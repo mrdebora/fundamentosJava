@@ -1,0 +1,9 @@
+# Arquivos compilados
+*.class
+
+# Arquivos compactados
+*.zip
+
+# Arquivos temporários
+*.tmp
+*.log
