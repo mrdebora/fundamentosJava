@@ -1,0 +1,10 @@
+import java.util.Scanner;
+
+public class Exe {
+    public static void main(String[] args) {
+
+    Scanner leitor = new Scanner(System.in);
+    String nome = leitor.nextLine();
+    System.out.println("Olá " + nome);
+    }
+}
